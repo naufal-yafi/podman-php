@@ -1,0 +1,4 @@
+podman-compose.yml
+
+app/*
+!app/PUT_YOUR_PROJECTS
