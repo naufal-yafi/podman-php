@@ -12,6 +12,7 @@ podman-compose up
   - [Init Machine](#init-machine)
   - [Codeigniter Setup to Get ENV](#codeigniter-setup-to-get-env)
   - [Session Configuration](#session-configuration)
+  - [cURL](#curl)
   - [Permissions](#permissions)
     - [Laravel](#laravel)
     - [Codeigniter](#codeigniter)
@@ -44,6 +45,14 @@ Update `config.php` in CodeIgniter:
 
 ```php
 $config['sess_save_path'] = '/tmp';
+```
+
+## cURL
+
+```php
+# don't use http://localhost:8000
+
+$request = curl_init('http://laravel:80' . '/api/login');
 ```
 
 ## Permissions
